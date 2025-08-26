@@ -1,0 +1,10 @@
+# Unity/Android temp & build stuff
+.utmp/
+RelWithDebInfo/
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+.gradle/
